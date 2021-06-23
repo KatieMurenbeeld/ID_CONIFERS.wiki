@@ -7,5 +7,5 @@ In this repository you will find:
 * Code for generating multiple parameter ensembles for one and up to four coniferous plant functional types (PFTs). 
 * Code for analyzing outputs from testing the parameters within the Functionally Assembled Terrestrial Ecosystem Simulator (FATES) of the Community Land Model (CLM).
 
-If you have any question or run into issue please raise a concern or issue or email Katie at:
+If you have any question or run into issues please raise a concern or issue or email Katie at:
 katiemurenbeeld@u.boisestate.edu
